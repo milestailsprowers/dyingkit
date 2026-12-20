@@ -1,4 +1,4 @@
-hi at the time of writing this im going through someyhing bad and i might need a few days to recover from it. if i have “dni” in my name then please don’t talk to me.. you can send me strawpage gimmicks however. please always interact with extreme care. dont try and start anything with me. i can’t handle it anymore.
+kill
 
 <!--
 **milestailsprowers/milestailsprowers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
